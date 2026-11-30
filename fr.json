@@ -3276,7 +3276,7 @@
         "error_title": "Quelque chose s'est mal passé",
         "error_description": "Impossible de charger ces données. Veuillez réessayer.",
         "retry": "Réessayer",
-        "edit_required": "Requis",
+        "edit_required": "Obligatoire",
         "edit_save": "Sauvegarder",
         "edit_cancel": "Annuler",
         "copied_announce": "Copié dans le presse-papiers",
