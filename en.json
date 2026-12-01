@@ -200,7 +200,8 @@
         "yes": "Yes",
         "your_available_aliases": "Your Available Aliases",
         "ask_read_receipts": "Permit the user to ask for read receipt",
-        "unlimited": "Unlimited"
+        "unlimited": "Unlimited",
+        "show_login_as_user": "Show “Login as user”"
     },
     "action": {
         "click_open": "Click to open",
@@ -2288,7 +2289,8 @@
         "add_account": "Add account",
         "something_went_wrong": "Something went wrong",
         "could_not_load_accounts": "We could not load accounts. Try again.",
-        "retry": "Retry"
+        "retry": "Retry",
+        "login_as_user": "LOGIN AS USER"
     },
     "locale": {
         "English": "English",
