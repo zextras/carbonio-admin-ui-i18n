@@ -1682,7 +1682,8 @@
         "add_account": "Aggiungi account",
         "something_went_wrong": "Qualcosa è andato storto",
         "could_not_load_accounts": "Impossibile caricare gli account. Riprova.",
-        "retry": "Riprova"
+        "retry": "Riprova",
+        "login_as_user": "ACCEDI COME UTENTE"
     },
     "message": {
         "snackbar": {
@@ -2468,7 +2469,8 @@
         "hidden_in_gal": "Nascondi dalla GAL",
         "ask_read_receipts": "Consenti all'utente di richiedere una ricevuta di lettura",
         "where_do_we_store_it": "Dove lo memorizziamo?",
-        "unlimited": "Illimitato"
+        "unlimited": "Illimitato",
+        "show_login_as_user": "Mostra \"Accedi come utente\""
     },
     "connection": {
         "access_key": "Chiave d'Accesso",
