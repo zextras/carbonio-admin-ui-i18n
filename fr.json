@@ -1531,7 +1531,8 @@
         "add_account": "Ajouter un compte",
         "something_went_wrong": "Quelque chose s'est mal passé",
         "could_not_load_accounts": "Impossible de charger les compte. Veuillez réessayer.",
-        "retry": "Réessayer"
+        "retry": "Réessayer",
+        "login_as_user": "SE CONNECTER EN TANT QU'UTILISATEUR"
     },
     "message": {
         "snackbar": {
@@ -2453,7 +2454,8 @@
         "no": "Non",
         "yes": "Oui",
         "ask_read_receipts": "Autoriser l'utilisateur à demander un accusé de réception",
-        "unlimited": "Illimité"
+        "unlimited": "Illimité",
+        "show_login_as_user": "Afficher « Se connecter en tant qu'utilisateur »"
     },
     "connection": {
         "access_key": "Clé d’accès",
