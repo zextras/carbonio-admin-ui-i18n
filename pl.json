@@ -475,7 +475,9 @@
             "allowSetupDeferralDuringGracePeriodInfo": "Użytkownicy mogą pomijać kreator przez ograniczony czas. Komunikat będzie pojawiał się ponownie przy każdym logowaniu dopóki konfiguracja nie zostanie ukończona lub do końca okresu odroczenia.",
             "gracePeriodExpirationDate": "Ustaw koniec okresu odroczenia ",
             "allowSetupFromUntrustedNetworks": "Zezwalaj na konfigurację uwierzytelniania dwuetapowego z niezaufanych sieci",
-            "allowSetupFromUntrustedNetworksInfo": "Pozwala użytkownikom bez hasła jednorazowego stworzyć uwierzytelnianie dwuetapowe przy zalogowaniu się z niezaufanej sieci. Wyłącz tę opcję, aby blokować dostęp z niezaufanych sieci dopóki uwierzytelnianie dwuetapowe nie zostanie skonfigurowane."
+            "allowSetupFromUntrustedNetworksInfo": "Pozwala użytkownikom bez hasła jednorazowego stworzyć uwierzytelnianie dwuetapowe przy zalogowaniu się z niezaufanej sieci. Wyłącz tę opcję, aby blokować dostęp z niezaufanych sieci dopóki uwierzytelnianie dwuetapowe nie zostanie skonfigurowane.",
+            "title": "Konta",
+            "count": "{{count}} kont"
         },
         "editAccount": {
             "invalidaEmailError": "Co najmniej jeden adres e-mail jest nieprawidłowy.",
@@ -1222,7 +1224,7 @@
         "certificate_invalid": "Certyfikat jest nieprawidłowy",
         "certificate_type": "Typ certyfikatu",
         "copyrights_information": "Informacje o prawach autorskich",
-        "delete_domain_certificate_content": "Usuwasz certyfikat domeny. <br />Czy na pewno chcesz go usunąć?",
+        "delete_domain_certificate_content": "Usuwasz certyfikat domeny.<br /> Czy na pewno chcesz go usunąć?",
         "delete_domain_certificate_header": "Usunąć certyfikat domeny?",
         "domain_certificate": "Certyfikat domeny",
         "domain_certificate_ca_chain": "Łańcuch CA certyfikatu domeny",
@@ -1772,7 +1774,7 @@
         "click_to_copy": "Kliknij, aby skopiować",
         "detailsfeedback__collected_msg": "Następujące szczegóły są zbierane wraz z opinią",
         "details_feedback__collected_msg": "Następujące szczegóły są zbierane wraz z opinią",
-        "carbonio_community_edition": "Carbonio CE",
+        "carbonio_community_edition": "Carbonio Community Edition",
         "carbonio_admin_ui_version": "Wersja Carbonio Admin UI",
         "allow_all_permission_to_send_feedback_to_zextras": "Aby wysłać opinię, udziel tych uprawnień w sekcji prywatność",
         "allow_permission_to_send_feedback_to_zextras": "Aby wysłać opinię, udziel tych uprawnień w sekcji prywatność",
@@ -1900,7 +1902,14 @@
         "clear": "Wyczyść",
         "toggle_suggestions": "Pokaż/ukryj sugestie",
         "rows_per_page": "Wiersze na stronę",
-        "go_to_page": "Przejdź do strony"
+        "go_to_page": "Przejdź do strony",
+        "edit_account": "Edytuj konto",
+        "display_name_saved": "Zapisano wyświetlaną nazwę: {{value}}",
+        "add_account": "Dodaj konto",
+        "something_went_wrong": "Coś poszło nie tak",
+        "could_not_load_accounts": "Nie udało się załadować kont. Spróbuj ponownie.",
+        "retry": "Spróbuj ponownie",
+        "login_as_user": "ZALOGUJ SIĘ JAKO UŻYTKOWNIK"
     },
     "message": {
         "snackbar": {
@@ -2446,7 +2455,8 @@
         "no": "Nie",
         "yes": "Tak",
         "ask_read_receipts": "Zezwól użytkownikowi na zapytanie o potwierdzenie przeczytania",
-        "unlimited": "Nielimitowane"
+        "unlimited": "Nielimitowane",
+        "show_login_as_user": "Pokazuj \"Zaloguj się jako użytkownik\""
     },
     "privacy": {
         "survey_feedback_sub_1": "Nie martw się, ankiety będą szybkie, proste i bardzo pomogą nam zrozumieć co robimy dobrze a co źle.",
@@ -2643,7 +2653,7 @@
         "warning": "OSTRZEŻENIE",
         "notifications_list": "Lista powiadomień"
     },
-    "cumminity_edition": "CE!",
+    "cumminity_edition": "Community Edition!",
     "to_carbonio": "do Carbonio!",
     "select_bucket_or_create_bucket": "Wygląda na to, że nie ustawiłeś typu bucketu.\nKliknij w przycisk \"STWÓRZ +\", aby stworzyć nowy.",
     "virtual_hosts": {
