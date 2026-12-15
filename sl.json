@@ -1792,7 +1792,8 @@
         "type_the_new_alias_name": "Vnesite novo ime vzdevka in izberite domeno, da ga dodate med razpoložljive vzdevke",
         "select_email_otp": "Izberi e-poštni naslov za pošiljanje OTP ali kopiraj zgornjo kodo",
         "service_label_password": " Geslo za {{ service_label }}",
-        "where_to_store_sent_emails": "Kje shraniti poslano e-pošto?"
+        "where_to_store_sent_emails": "Kje shraniti poslano e-pošto?",
+        "unlimited": "Neomejeno"
     },
     "backup": {
         "advanced": "Napredno",
@@ -1819,8 +1820,8 @@
         "initialising_backup_check_your_notifications_for_updates": "ZAČETEK VARNOSTNEGA KOPIRANJA... PREVERITE OBVESTILA ZA POSODOBITVE",
         "initialize_backup": "Inicializiraj varnostno kopijo",
         "kb": "KB",
-        "keep_delete_accounts_in_backup": "Obdrži izbrisane račune v varnostni kopiji",
-        "keep_delted_items_backup": "Obdrži izbrisane elemente v varnostni kopiji",
+        "keep_delete_accounts_in_backup": "Hrani izbrisane račune v varnostni kopiji (dni)",
+        "keep_delted_items_backup": "Obdrži izbrisane elemente v varnostni kopiji (dni)",
         "latency": "Zakasnitev",
         "latency_high_threshold_ms": "Visok prag zakasnitve (ms)",
         "latency_low_threshold": "Nizek prag zakasnitve",
@@ -1868,15 +1869,18 @@
         "run_smartscan_at_startup": "Zaženi pametno pregledovanje ob zagonu",
         "schedule_automatic_retention_policies": "Razporedi samodejna pravila hrambe",
         "tuning_options": "Možnosti optimizacije",
-        "keep_deleted_item_in_backup": "Obdrži izbrisane elemente v varnostni kopiji",
+        "keep_deleted_item_in_backup": "Obdrži izbrisane elemente v varnostni kopiji (dni)",
         "latency_high_threshold": "Visok prag zakasnitve",
         "local_volume_reload_if_you_changed_this_value": "Krajevni nosilec (ponovno naloži, če si spremenil vrednost)",
         "minimum_space_threshold": "Minimalni prag prostora",
         "module_enable_at_startup": "Modul omogočen ob zagonu",
         "set_backup_forever_msg": "Če nastavite 0, bodo vaši podatki shranjeni v varnostni kopiji za vedno",
         "backup_is_enabled_at_startup": "Varnostno kopiranje je omogočeno ob zagonu",
-        "keep_deleted_account_in_the_backup": "Obdrži izbrisani račun v varnostni kopiji",
-        "save_index": "Shrani indeks"
+        "keep_deleted_account_in_the_backup": "Hrani izbrisan račun v varnostni kopiji (dni)",
+        "save_index": "Shrani indeks",
+        "config": {
+            "scheduleBackupPurge": "Načrtuj čiščenje varnostnih kopij"
+        }
     },
     "buckets": {
         "alibaba_regions": {
@@ -2029,7 +2033,13 @@
             "last_validation_check": "Zadnje preverjanje veljavnosti",
             "next_validation_deadline_tooltip": "Ta datum predstavlja zadnji dan, ko bo licenca še vedno popolnoma funkcionalna, če podatkov o uporabi ni poslano na Zextras Subscription Service.\n\nKer gre za naročnino plačilo na uporabo (PPU), sistem samodejno poroča o dnevni uporabi podatkov na Zextras Subscription Service. Uporabniška akcija ni potrebna, če komunikacija deluje pravilno. Če sistem ne more kontaktirati storitve, se uporabi 7-dnevno obdobje tolerance. To obdobje tolerance se samodejno obnovi vsakič, ko je uspešno kontaktiran Zextras Subscription Service.",
             "next_validation_deadline": "Naslednji rok preverjanja veljavnosti",
-            "renew": "OBNOVI"
+            "renew": "OBNOVI",
+            "date_start": "Začetni datum",
+            "maintenance_end_date": "Datum konca vzdrževanja",
+            "date_end": "Datum konca",
+            "last_validation_check_tooltip": "Ta datum predstavlja zadnji dan, ko je bila licenca potrjena s strani Zextras naročniškega servisa.\n\nKer gre za naročnino plačilo na uporabo (PPU), sistem avtomatsko poroča o dnevni uporabi podatkov Zextras naročniškem servisu. Uporabnikove akcije niso potrebne, če komunikacija deluje pravilno. Če sistem ne more kontaktirati servisa, se uporabi 7-dnevni rok tolerance. Ta rok tolerance se avtomatsko podaljša vsakič, ko Zextras naročniški servis uspešno kontaktira.",
+            "maxCarbonioVersion": "Najvišja različica Carbonio",
+            "updateTime": "Čas posodobitve"
         }
     },
     "cos": {
@@ -2314,7 +2324,7 @@
         "one_or_more_ip_invalid": "En ali več IP naslovov je neveljavnih",
         "something_went_wrong": "Nekaj je šlo narobe",
         "contact_support": "Stopite v stik s podporo ali poskusite osvežiti stran",
-        "loading_page": "Oprostite, pri nalaganju te strani je prišlo do napake."
+        "loading_page": "Žal je pri nalaganju te strani prišlo do napake."
     },
     "have_not_setup_bucket_type": "Zdi se, da niste nastavili vrste shrambe (bucket)",
     "hsm": {
