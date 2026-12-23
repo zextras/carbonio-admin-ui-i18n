@@ -2442,7 +2442,6 @@
         "set_global_config": "Konfiguracja SetGlobal",
         "user_can_specify_forwarding_address": "Użytkownik może określać adres przekazania dalej",
         "user_can_specify_mail_forwarding_filter": "Użytkownik może określać filtr przekazania dalej e-maili",
-        "send_recipients_see_the_mail": "Wyślij {{right}} (odbiorcy zobaczą adres {{targetEmail}} jako adres nadawcy)",
         "abq_status": "Status ABQ",
         "otp_devices": "Urządzenia hasła jednorazowego",
         "as_new_email_arrives": "Kiedy przyjdzie nowy e-mail",
