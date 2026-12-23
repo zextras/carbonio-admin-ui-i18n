@@ -2314,7 +2314,6 @@
         "delegated_administration": "Делегированный администратор",
         "global_administration": "Глобальный администратор",
         "service_label_password": " Пароль {{ service_label }}",
-        "send_as_recipients": "Отправить как (получатели будут отображать адрес электронной почты отправителя {{targetEmail}})",
         "send_recipients_see_the_mail": "Отправить {{right}} (получатели будут отображать адрес электронной почты отправителя {{targetEmail}})",
         "user_can_specify_mail_forwarding_filter": "Пользователь может указать фильтр пересылки почты",
         "click_to_revert": "Нажать для возврата.",
