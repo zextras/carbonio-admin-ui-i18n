@@ -1749,7 +1749,6 @@
         "send_on_behalf_of_check": "Pošlji v imenu",
         "send_read_mails": "Pošlji in beri pošto (brez pravic za ustvarjanje map / upravljanje pošte)",
         "send_read_manage_mails": "Pošlji, beri in upravljaj pošto (vse zgoraj)",
-        "send_recipients_see_the_mail": "Pošlji {{right}} (prejemniki bodo videli ta naslov pošiljatelja {{targetEmail}})",
         "send_the_otp_to": "Pošlji OTP na",
         "sendin_options": "Možnosti pošiljanja",
         "sending_options": "Možnosti pošiljanja",
