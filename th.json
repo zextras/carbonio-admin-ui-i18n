@@ -2232,7 +2232,6 @@
         "sendin_options": "ตัวเลือกการส่ง",
         "sending_options": "ตัวเลือกการส่ง",
         "who_will_be_delegates": "ใครจะเป็นผู้ได้รับมอบหมาย?",
-        "send_as_behalf": "ส่งในนามของ (ผู้รับจะเห็นอีเมลผู้ส่ง {{targetEmail}})",
         "add_user_on_delegates_list": "เพิ่มผู้ใช้ในรายการผู้รับมอบสิทธิ์",
         "all_folders": "โฟลเดอร์ทั้งหมด (รวมถึงโฟลเดอร์ที่จะสร้างในภายหลังด้วย)",
         "delegate_created_successfully": "สร้างผู้รับมอบสิทธิ์เรียบร้อยแล้ว",
