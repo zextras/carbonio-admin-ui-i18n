@@ -2455,7 +2455,6 @@
         "set_global_config": "Config SetGlobal",
         "user_can_specify_forwarding_address": "L'utente può specificare l'indirizzo di inoltro",
         "user_can_specify_mail_forwarding_filter": "L'utente può specificare il filtro di inoltro per le mail",
-        "send_recipients_see_the_mail": "Invia {{right}} (i destinatari vedranno questo indirizzo come mittente {{targetEmail}})",
         "abq_status": "Stato ABQ",
         "otp_devices": "Dispositivi OTP",
         "as_new_email_arrives": "Quando arriva una nuova email",
