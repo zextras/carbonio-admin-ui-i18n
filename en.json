@@ -3334,5 +3334,7 @@
         "search_placeholder": "Search…",
         "clear_search": "Clear search",
         "toolbar": "Table actions"
-    }
+    },
+    "send_as_description": "Send as (recipients will see {{targetEmail}} as the sender)",
+    "send_on_behalf_description": "Send on behalf of (recipients will see {{granteeEmail}} on behalf of {{targetEmail}})"
 }
