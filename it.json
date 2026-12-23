@@ -2399,7 +2399,6 @@
         "send_read_manage_mails": "Invia, Leggi e Gestisci mail (tutte le precedenti)",
         "what_rights_will_the_delegate_have": "Quali permessi avrà il delegato?",
         "save_it_to_sent_folder": "Salva nella cartella Inviati",
-        "send_as_behalf": "Invia per conto di ( i destinatari vedranno questo indirizzo come mittente {{targetEmail}})",
         "delegate_deleted_successfully": "Permessi del delegato eliminati con successo",
         "delegate_rights": "Permessi del delegato",
         "delegate_updated_successfully": "Permessi del delegato aggiornati con successo",
