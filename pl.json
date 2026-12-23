@@ -2367,7 +2367,6 @@
         "on_behalf_of": "w imieniu",
         "abstract": "Abstrakcyjne",
         "read_mails_only": "Tylko wyświetlanie e-maili (brak uprawnień do wysyłania e-maili)",
-        "send_as_behalf": "Wysyłanie w imieniu (odbiorcy będą widzieć {{targetEmail}} jako adres nadawcy)",
         "send_read_mails": "Wysyłanie i wyświetlanie e-maili (brak uprawnień do tworzenia folderów i zarządzania e-mailami)",
         "deligate_abstract_text": "Użytkownik {{granteeEmail}} będzie mógł wysyłać e-maile {{right}} {{targetEmail}}",
         "all_folders": "Wszystkie foldery (w tym foldery, które zostaną stworzone w przyszłości)",
