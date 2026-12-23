@@ -2350,7 +2350,6 @@
         "get_global_config": "Config GetGlobal",
         "global_administration": "Administração global",
         "send_recipients_see_the_mail": "Enviar {{right}} (os destinatários exibirão o email do remetente {{targetEmail}})",
-        "send_as_recipients": "Enviar como (os destinatários exibirão este email do remetente {{targetEmail}})",
         "abq_status": "Status de ABQ",
         "otp_devices": "Dispositivos OTP",
         "as_new_email_arrives": "Quando receber um e-mail novo",
