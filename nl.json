@@ -2031,7 +2031,6 @@
         "select_delegate_folder": "Selecteer welke mappen de gedelegeerde kan bekijken",
         "select_mode": "SELECTEER MODUS",
         "send_mails_only": "Alleen mails versturen (geen toegang tot mappen)",
-        "send_as_behalf": "Verzenden als (ontvangers krijgen deze e-mail {{targetEmail}}) van de afzender te zien",
         "who_will_be_delegates": "Wie worden de gedelegeerden?",
         "DELETE": "VERWIJDEREN",
         "SAVE": "OPSLAAN",
