@@ -2299,7 +2299,6 @@
         "send_read_manage_mails": "मेल भेजना, पढ़ना और मैनेज करना (ऊपर में से सब)",
         "sendin_options": "भेजने के ऑप्शन",
         "sending_options": "भेजने के ऑप्शन",
-        "send_as_behalf": "इनकी ओर से भेजें (पाने वालों को सेंडर {{targetEmail}} दिखेगा)",
         "create": "बनाएँ",
         "label": "लेबल",
         "remove": "हटाएँ",
