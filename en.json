@@ -153,7 +153,6 @@
         "select_email_otp": "Select an email address to send the OTP to or copy the code above",
         "select_mode": "SELECT MODE",
         "send": "SEND",
-        "send_as_behalf": "Send on Behalf of (recipients will will display this sender email {{targetEmail}})",
         "send_check": "Send",
         "send_mails_only": "Send Mails only (no access to folders)",
         "send_on_behalf_of_check": "Send on Behalf of",
