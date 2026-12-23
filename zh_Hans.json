@@ -1869,7 +1869,6 @@
         "delegate_deleted_successfully": "被委派人权限已删除成功",
         "do_not_save_it": "不要保存",
         "read_mails_only": "仅读取邮件（无发送邮件权限）",
-        "send_as_behalf": "代为发送（收件人将展示此发件人邮件 {{targetEmail}}）",
         "delegate_created_successfully": "被委派人已创建成功",
         "delegate_rights": "被委派人权限",
         "delegate_updated_successfully": "被委派人权限已更新成功",
