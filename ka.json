@@ -1596,7 +1596,6 @@
         "allow_user_check_minimum_interval": "მომხმარებლისთვის შემოწმების მინიმალური ინტერვალის შეცვლის ნების დართვა",
         "enable_address_for_new_email_notifications": "მისამართისთვის ახალი ელფოსტების გაფრთხილებების მიღების ნების დართვა",
         "send_read_manage_mails": "ელფოსტების გაგზავნა, წაკითხვა და მართვა (ყველა ზემორე)",
-        "send_recipients_see_the_mail": "{{right}}-ით გაგზავნა (მიმღებები აჩვენებენ ამ გამომგზავნის ელფოსტას {{targetEmail}})",
         "able_to_see_password_once": " გაითვალისწინეთ: პაროლის ნახვას <bold>მხოლოდ ერთხელ</bold> შეძლებთ",
         "deligate_abstract_text": "მომხმარებელს {{granteeEmail}} ექნება უფლება, გააგზავნოს ფოსტა {{right}} {{targetEmail}}",
         "please_note_code": "გაითვალისწინეთ: ამ კოდების ნახვა, მხოლოდ, ერთხელ შეგიძლიათ.",
