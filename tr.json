@@ -2261,7 +2261,6 @@
         "who_will_be_delegates": "Alt yöneticiler kimler olsun?",
         "delegate_deleted_successfully": "Alt Yetkili izinleri başarıyla silindi",
         "i_want_to_select": "Klasörleri seçmek istiyorum",
-        "send_as_behalf": "Kişi Yerine Gönderim (alanlar gönderen olarak {{targetEmail}} görecek)",
         "NEXT": "İLERİ",
         "abstract": "Özet Bilgi",
         "on_behalf_of": "yerine",
