@@ -2301,7 +2301,6 @@
         "who_will_be_delegates": "Quem serão os delegados?",
         "add_user_on_delegates_list": "Adicionar usuário à lista de delegados",
         "ADD": "ADICIONAR",
-        "send_as_behalf": "Enviar em nome de (os destinatários verão o endereço {{targetEmail}} como remetente)",
         "send_check": "Enviar",
         "services": "Serviços",
         "status": "Status",
