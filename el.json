@@ -165,7 +165,6 @@
         "select_mode": "ΕΠΙΛΟΓΗ ΛΕΙΤΟΥΡΓΙΑΣ",
         "send": "ΑΠΟΣΤΟΛΗ",
         "send_as_behalf": "Αποστολή εκ Μέρους (οι παραλήπτες θα βλέπουν αυτό το email αποστολέα {{targetEmail}})",
-        "send_as_recipients": "Αποστολή ως (οι παραλήπτες θα βλέπουν αυτό το email αποστολέα {{targetEmail}})",
         "send_check": "Αποστολή",
         "send_mails_only": "Μόνο Αποστολή Email (χωρίς πρόσβαση σε φακέλους)",
         "send_on_behalf_of_check": "Αποστολή εκ Μέρους",
