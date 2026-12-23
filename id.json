@@ -2232,7 +2232,6 @@
         "enable_new_mail_toast_notification": "Aktifkan Notifikasi Toast Email Baru",
         "hidden_in_gal": "Disembunyikan dari GAL",
         "included_in_backup": "Terdapat di Cadangan",
-        "send_recipients_see_the_mail": "Kirim {{right}} (penerima akan menampilkan email pengirim ini {{targetEmail}})",
         "otp_devices": "Perangkat OTP",
         "ask_read_receipts": "Izinkan pengguna meminta tanda sudah dibaca"
     },
