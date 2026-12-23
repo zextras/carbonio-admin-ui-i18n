@@ -169,7 +169,6 @@
         "send_on_behalf_of_check": "Αποστολή εκ Μέρους",
         "send_read_mails": "Αποστολή και Ανάγνωση Email (χωρίς δικαίωμα δημιουργίας φακέλων / διαχείρισης email)",
         "send_read_manage_mails": "Αποστολή, Ανάγνωση και Διαχείριση Email (όλα τα παραπάνω)",
-        "send_recipients_see_the_mail": "Αποστολή {{right}} (οι παραλήπτες θα βλέπουν αυτό το email αποστολέα {{targetEmail}})",
         "send_the_otp_to": "Αποστολή του OTP στο",
         "sendin_options": "Επιλογές Αποστολής",
         "sending_options": "Επιλογές Αποστολής",
