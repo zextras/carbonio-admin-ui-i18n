@@ -1722,7 +1722,6 @@
         "deligate_abstract_text": "سيتمكن المستخدم {{granteeEmail}} من إرسال رسائل البريد الإلكتروني {{right}} لـ {{targetEmail}}",
         "global_address_list_access": "الوصول إلى قائمة العناوين العالمية",
         "send_as_behalf": "إرسال بالنيابة عن (سيتم عرض بريد المرسل الإلكتروني هذا على المستلمين {{targetEmail}})",
-        "send_as_recipients": "إرسال كـ (سيعرض المستلمون بريد المرسل الإلكتروني هذا {{targetEmail}})",
         "offline_support_for_advanced_ajax_client": "الدعم المتقدم للعميل دون الاتصال بالإنترنت (Ajax)",
         "please_note_code": "يرجى ملاحظة: لن تتمكن من رؤية هذه الرموز إلا مرة واحدة.",
         "out_of_the_office_reply": "الرد عندما تكون خارج المكتب",
