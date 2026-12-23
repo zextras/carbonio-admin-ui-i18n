@@ -2442,7 +2442,6 @@
         "right_for_selected_user_deleted_successfully": "Les droits de l'utilisateur sélectionné ont été supprimés avec succès",
         "service_label_password": " Mot de passe de {{ service_label }}",
         "user_can_specify_forwarding_address": "L'utilisateur peut spécifier l'adresse de transfert",
-        "send_as_recipients": "Envoyer en tant que (les destinataires afficheront l'email de l'expéditeur {{targetEmail}})",
         "send_recipients_see_the_mail": "Envoyer {{right}} (les destinataires afficheront l'email de l'expéditeur {{targetEmail}})",
         "abq_status": "Statut ABQ",
         "otp_devices": "Appareils OTP",
