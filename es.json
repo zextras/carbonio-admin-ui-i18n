@@ -2241,7 +2241,6 @@
         "set_global_config": "Configuración SetGlobal",
         "user_can_specify_forwarding_address": "El usuario puede especificar una dirección de reenvío",
         "user_can_specify_mail_forwarding_filter": "El usuario puede especificar un filtro para reenvío",
-        "send_as_recipients": "Enviar como (los destinatarios mostrarán este email del remitente {{targetEmail}})",
         "send_recipients_see_the_mail": "Enviar {{right}} (los destinatarios mostrarán este email del remitente {{targetEmail}})",
         "abq_status": "Estado de ABQ",
         "as_new_email_arrives": "Conforme llegue un correo electrónico",
