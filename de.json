@@ -2155,7 +2155,6 @@
         "included_in_backup": "In das Backup einschließen",
         "no": "Nein",
         "otp_devices": "OTP Geräte",
-        "send_recipients_see_the_mail": "{{right}} senden (Empfänger sehen diese Absender-E-Mail {{targetEmail}})",
         "yes": "Ja",
         "ask_read_receipts": "Erlauben, dass der Benutzer eine Lesebestätigung anfordern kann",
         "unlimited": "Unbegrenzt"
