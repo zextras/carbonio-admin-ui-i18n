@@ -2234,7 +2234,6 @@
         "hidden_in_gal": "Disembunyikan dari GAL",
         "included_in_backup": "Terdapat di Cadangan",
         "send_recipients_see_the_mail": "Kirim {{right}} (penerima akan menampilkan email pengirim ini {{targetEmail}})",
-        "send_as_recipients": "Kirim sebagai (penerima akan menampilkan email pengirim ini {{targetEmail}})",
         "otp_devices": "Perangkat OTP",
         "ask_read_receipts": "Izinkan pengguna meminta tanda sudah dibaca"
     },
