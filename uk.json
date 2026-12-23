@@ -94,7 +94,6 @@
         "send_on_behalf_of_check": "Надіслати від імені",
         "send_read_mails": "Надсилання та читання листів (без прав на створення папок / керування листами)",
         "send_read_manage_mails": "Надсилання, читання та керування листами (все перераховане вище)",
-        "send_recipients_see_the_mail": "Надіслати {{right}} (отримувачі побачать цю електронну адресу відправника {{targetEmail}})",
         "sendin_options": "Параметри надсилання",
         "sending_options": "Параметри надсилання",
         "service_label_password": " Пароль {{ service_label }}",
