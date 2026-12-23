@@ -2287,7 +2287,11 @@
         "something_went_wrong": "Something went wrong",
         "could_not_load_accounts": "We could not load accounts. Try again.",
         "retry": "Retry",
-        "login_as_user": "LOGIN AS USER"
+        "login_as_user": "LOGIN AS USER",
+        "activate": "Activate",
+        "resources_activated_count": "{{count}} resources activated",
+        "resources_already_active": "The selected resources are already active",
+        "resources_activate_failed": "Could not activate the selected resources"
     },
     "locale": {
         "English": "English",
