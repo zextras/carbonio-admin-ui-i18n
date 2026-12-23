@@ -1786,7 +1786,6 @@
         "ask_read_receipts": "Dovoli uporabniku, da zahteva potrdilo o branju",
         "services_passphrase_deleted_successfully": "Geselna fraza storitev je bila uspešno izbrisana",
         "notify_changes_by_delegated_access": "Obvesti o spremembah, ki jih naredijo pooblaščeni računi",
-        "send_as_behalf": "Pošlji v imenu (prejemniki bodo videli ta naslov pošiljatelja {{targetEmail}})",
         "switch_simplified": "Preklopi na poenostavljen pogled",
         "type_the_new_alias_name": "Vnesite novo ime vzdevka in izberite domeno, da ga dodate med razpoložljive vzdevke",
         "select_email_otp": "Izberi e-poštni naslov za pošiljanje OTP ali kopiraj zgornjo kodo",
