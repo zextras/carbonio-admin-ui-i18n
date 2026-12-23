@@ -2307,7 +2307,6 @@
         "included_in_backup": "รวมอยู่ในการสำรองข้อมูล",
         "no": "ไม่",
         "yes": "ใช่",
-        "send_as_recipients": "ส่งในนาม (ผู้รับจะเห็นอีเมลผู้ส่ง {{targetEmail}})",
         "send_recipients_see_the_mail": "ส่ง {{right}} (ผู้รับจะเห็นอีเมลผู้ส่ง {{targetEmail}})",
         "mail": "จดหมาย",
         "ask_read_receipts": "อนุญาตให้ผู้ใช้ขอใบตอบรับการเปิดอ่าน"
