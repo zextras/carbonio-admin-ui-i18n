@@ -179,7 +179,6 @@
         "password_allow_once_user_to_connect": "Ova lozinka će omogućiti korisniku da se prijavi na ovu uslugu bez 2FA čak i sa nepouzdane mreže.",
         "what_rights_will_the_delegate_have": "Koja prava će imati delegirani?",
         "use_ical_delegation_model_for_shared_calendars": "Koristite model delegacije iCal-a za dijeljene kalendare",
-        "send_as_behalf": "Slanje u ime (primatelji će prikazivati ovu e-mail adresu pošiljaoca {{targetEmail}})",
         "this_user_must_change_password": "Korisnik mora promijeniti lozinku",
         "read_mails_only": "Samo čitanje e-mailova (bez prava za slanje mailova)",
         "delete_password_of_user_ldap": "Brišete lozinku za <bold>{{name}}</bold> iz LDAP-a. Jeste li sigurni da želite obrisati?",
