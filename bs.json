@@ -123,7 +123,6 @@
         "select_email_otp": "Izaberite e-mail adresu za slanje OTP-a ili kopirajte kod iznad",
         "select_mode": "IZABERI NAČIN RADA",
         "send": "POŠALJI",
-        "send_as_recipients": "Pošalji kao (primatelji će prikazati ovu e-mail adresu pošiljatelja {{targetEmail}})",
         "send_check": "Pošalji",
         "send_mails_only": "Samo slanje e-mailova (nema pristupa fascikli)",
         "send_on_behalf_of_check": "Poslati u ime",
