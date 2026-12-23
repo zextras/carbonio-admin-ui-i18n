@@ -2349,7 +2349,6 @@
         "user_can_specify_forwarding_address": "यूज़र फ़ॉरवर्डिंग पता बता सकते हैं",
         "user_can_specify_mail_forwarding_filter": "यूज़र मेल फॉरवर्डिंग फ़िल्टर बता सकते हैं",
         "abq_status": "ABQ स्थिति",
-        "send_as_recipients": "इस रूप में भेजें (प्राप्तकर्ता इस प्रेषक ईमेल {{लक्ष्य ईमेल}} प्रदर्शित करेंगे) डिवाइस",
         "as_new_email_arrives": "जैसे ही नया ईमेल आता है",
         "enable_new_mail_notifications": "नई मेल आने की सूचना को सक्रिय करें",
         "enable_new_mail_toast_notification": "नई मेल टोस्ट कि अधिसूचना को सक्रिय करें",
