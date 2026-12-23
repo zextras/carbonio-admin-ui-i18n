@@ -2183,7 +2183,6 @@
         "search_here_for_an_account": "Buscar aquí la cuenta deseada",
         "select_delegate_folder": "Seleccionar las carpetas que puede ver el delegado",
         "select_mode": "SELECCIONAR MODO",
-        "send_as_behalf": "Enviar en nombre de (los destinatarios verán la dirección {{targetEmail}} como remitente)",
         "send_mails_only": "Enviar solamente e-mails (sin acceso a carpetas)",
         "send_read_mails": "Enviar y leer e-mails (sin derecho a crear carpetas/administrar mensajes)",
         "send_read_manage_mails": "Enviar, leer y administrar e-mails (todos los anteriores)",
