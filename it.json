@@ -1683,7 +1683,11 @@
         "something_went_wrong": "Qualcosa è andato storto",
         "could_not_load_accounts": "Impossibile caricare gli account. Riprova.",
         "retry": "Riprova",
-        "login_as_user": "ACCEDI COME UTENTE"
+        "login_as_user": "ACCEDI COME UTENTE",
+        "resources_activate_failed": "Impossibile attivare le risorse selezionate",
+        "resources_already_active": "Le risorse selezionate sono già attive",
+        "resources_activated_count": "{{count}} risorse attivate",
+        "activate": "Attiva"
     },
     "message": {
         "snackbar": {
