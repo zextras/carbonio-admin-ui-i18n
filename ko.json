@@ -144,7 +144,6 @@
         "select_email_otp": "OTP를 보낼 이메일 주소를 선택하거나 위의 코드를 복사하세요",
         "select_mode": "모드 선택",
         "send": "전송",
-        "send_as_recipients": "전송자 (수신자는 이 발신자 이메일 {{targetEmail}}을 표시합니다)",
         "send_check": "보내기",
         "send_mails_only": "메일 전송만 (폴더 액세스 없음)",
         "send_on_behalf_of_check": "대신 송신",
