@@ -2021,7 +2021,6 @@
         "select_mode": "モードを選択する",
         "send_read_mails": "メールの送受信 (フォルダの作成/メールの管理はできません)",
         "send_read_manage_mails": "メールの送信、閲覧、管理 (上記すべて)",
-        "send_as_behalf": "代理送信 (受信者には送信者 {{target Email}} が表示されます)",
         "sending_options": "送信オプション",
         "where_do_we_store_it": "どこに保管しますか？",
         "who_will_be_delegates": "誰が代理人になりますか？",
