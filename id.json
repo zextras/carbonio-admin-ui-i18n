@@ -2163,7 +2163,6 @@
         "search_here_for_an_account": "Cari Akun di sini",
         "select_delegate_folder": "Pilih folder mana yang bisa dilihat delegasi",
         "select_mode": "PILIH MODE",
-        "send_as_behalf": "Kirim Atas Nama (penerima akan menampilkan email pengirim ini {{targetEmail}})",
         "send_mails_only": "Kirim Email saja (tak ada akses ke folder)",
         "send_read_mails": "Kirim dan Baca Email (tak ada hak untuk membuat folder/mengelola email)",
         "send_read_manage_mails": "Kirim, Baca dan Kelola Email (semua yang di atas)",
