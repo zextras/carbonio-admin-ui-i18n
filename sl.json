@@ -1744,7 +1744,6 @@
         "select_delegate_folder": "Izberi mape, ki jih lahko vidi pooblaščenec",
         "select_mode": "IZBERI NAČIN",
         "send": "POŠLJI",
-        "send_as_recipients": "Pošlji kot (prejemniki bodo videli ta naslov pošiljatelja {{targetEmail}})",
         "send_check": "Pošlji",
         "send_mails_only": "Samo pošiljanje pošte (brez dostopa do map)",
         "send_on_behalf_of_check": "Pošlji v imenu",
