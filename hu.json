@@ -565,7 +565,6 @@
         "search_fro_people": "Személyek keresése",
         "select_email_otp": "Válassza ki azt az e-mail-címet, amelyre az OTP kódot küldeni szeretné, vagy másolja be a fenti kódot",
         "send": "KÜLDÉS",
-        "send_as_recipients": "Küldés mint (a címzettek ezt a feladó e-mailt fogják látni: {{targetEmail}})",
         "send_read_mails": "E-mailek küldése és olvasása (nincs jogosultság mappák létrehozására/e-mailek kezelésére)",
         "allow_sending_cancellation_mail": "Lemondó e-mail küldésének engedélyezése",
         "always_show_mini_calendar": "Mininaptár mindig jelenjen meg",
