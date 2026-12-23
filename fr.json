@@ -2353,7 +2353,6 @@
         "Chats": "Chats",
         "domain": "Domaine",
         "files": "Drive",
-        "send_as_behalf": "Envoyer de la part de (les destinataires seront en mesure de voir l'expéditeur {{targetEmail}})",
         "send_read_manage_mails": "Envoyer, Lire et Gérer les emails (tous les droits cités)",
         "type_the_new_alias_name": "Saisissez le nouveau nom d'alias et sélectionnez un domaine pour l'ajouter à vos alias disponibles",
         "allow_user_check_minimum_interval": "Autoriser l'utilisateur à changer l'interval minimum de vérification",
