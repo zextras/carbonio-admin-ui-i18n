@@ -625,7 +625,6 @@
         "this_user_must_change_password": "Ennek a felhasználónak meg kell változtatnia a jelszavát",
         "type_the_new_alias_name": "Írja be az új aliasnevet és válasszon ki egy tartományt hogy hozzáadhassa a már meglévő aliasokhoz",
         "yes": "Igen",
-        "send_as_behalf": "Küldés a következő nevében (a címzettek ezt a feladó e-mailt fogják megjeleníteni: {{targetEmail}})",
         "services_passphrase": "Szolgáltatás jelmondata",
         "services_passphrase_created_successfully": "Szolgáltatások jelmondata sikeresen létrehozva",
         "services": "Szolgáltatások",
