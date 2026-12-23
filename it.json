@@ -3319,5 +3319,7 @@
         "search_placeholder": "Cerca…",
         "clear_search": "Cancella ricerca",
         "toolbar": "Azioni tabella"
-    }
+    },
+    "send_on_behalf_description": "Invia per conto di (i destinatari vedranno {{granteeEmail}} per conto di {{targetEmail}})",
+    "send_as_description": "Invia come (i destinatari vedranno {{targetEmail}} come mittente)"
 }
