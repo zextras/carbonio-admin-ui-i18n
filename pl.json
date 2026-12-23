@@ -1909,7 +1909,11 @@
         "something_went_wrong": "Coś poszło nie tak",
         "could_not_load_accounts": "Nie udało się załadować kont. Spróbuj ponownie.",
         "retry": "Spróbuj ponownie",
-        "login_as_user": "ZALOGUJ SIĘ JAKO UŻYTKOWNIK"
+        "login_as_user": "ZALOGUJ SIĘ JAKO UŻYTKOWNIK",
+        "activate": "Aktywuj",
+        "resources_activated_count": "Aktywowano {{count}} zasobów",
+        "resources_already_active": "Wybrane zasoby są już aktywne",
+        "resources_activate_failed": "Nie udało się aktywować wybranych zasobów"
     },
     "message": {
         "snackbar": {
@@ -3316,5 +3320,7 @@
         "search_placeholder": "Wyszukaj…",
         "clear_search": "Wyczyść wyszukiwanie",
         "toolbar": "Czynności tabeli"
-    }
+    },
+    "send_as_description": "Wyślij jako (odbiorcy zobaczą {{targetEmail}} jako nadawcę)",
+    "send_on_behalf_description": "Wyślij w imieniu (odbiorcy zobaczą {{granteeEmail}} w imieniu {{targetEmail}})"
 }
