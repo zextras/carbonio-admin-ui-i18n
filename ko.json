@@ -175,7 +175,6 @@
         "user_password_deleted": "사용자 비밀번호가 성공적으로 삭제되었습니다.",
         "user_password_set": "사용자 비밀번호 설정에 성공했습니다",
         "view_mail_as_html": "HTML로 메일 보기",
-        "send_recipients_see_the_mail": "{{right}} 발송(수신자는 이 발신자 이메일 {{targetEmail}}을 표시합니다)",
         "what_rights_will_the_delegate_have": "대리인은 어떤 권한을 가지게 되나요?",
         "where_do_we_store_it": "저장위치는 어디인가요?",
         "where_to_store_sent_emails": "보낸 편지를 어디다 저장할까요?",
