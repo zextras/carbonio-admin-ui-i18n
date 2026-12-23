@@ -1774,7 +1774,6 @@
         "read_only": "قراءة فقط",
         "save_it_to_sent_folder": "احفظه في المرسلة",
         "use_ical_delegation_model_for_shared_calendars": "استخدام نموذج تفويض آيكال -iCal- للتقاويم المشتركة",
-        "send_recipients_see_the_mail": "أرسل {{right}} (سيعرض المستلمون بريد المرسل الإلكتروني هذا {{targetEmail}})",
         "send_the_otp_to": "أرسل الرقم السري المتغير -OTP- إلى",
         "sending_options": "خيارات الإرسال",
         "service_label_password": " كلمة سر {{ service_label }}",
