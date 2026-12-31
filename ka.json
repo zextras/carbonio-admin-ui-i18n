@@ -1402,7 +1402,11 @@
         "something_went_wrong": "რაღაც არასწორად წავიდა",
         "could_not_load_accounts": "ანგარიშები ვერ ჩავტვირთეთ. კიდევ სცადეთ.",
         "retry": "თავიდან ცდა",
-        "login_as_user": "შესვლა მომხმარებლით"
+        "login_as_user": "შესვლა მომხმარებლით",
+        "activate": "გააქტიურება",
+        "resources_activated_count": "{{count}} რესურსი გააქტიურდა",
+        "resources_already_active": "არჩეული რესურსები უკვე აქტიურია",
+        "resources_activate_failed": "არჩეული რესურსების გააქტიურება შეუძლებელია"
     },
     "newOtp": {
         "printPinCodes": " "
@@ -3331,5 +3335,7 @@
         "search_placeholder": "ძებნა…",
         "clear_search": "ძებნის გასუფთავება",
         "toolbar": "ცხრილის ქმედებები"
-    }
+    },
+    "send_as_description": "გაგზავნა, როგორც (მიმღებები გამგზავნად {{targetEmail}}-ს დაინახავენ)",
+    "send_on_behalf_description": "გაგზავნა სხვის მაგიერ (მიმღებები დაინახავენ {{granteeEmail}}-ს {{targetEmail}}-ის მაგიერ)"
 }
